@@ -2,7 +2,7 @@ name: Test osv
 on: [push, pull_request]
 jobs:
   Test-osv:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     strategy:
       matrix:
         neovim_version: ['nightly', 'stable', 'v0.9.0', 'v0.10.0']
